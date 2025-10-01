@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Finance Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>💰 Personal Finance Tracker</h1>
+
+    <!-- Balance Section -->
+    <div class="card balance">
+      <h2>Balance: <span id="balance">0</span> ₹</h2>
+      <p><span class="income">Income: <span id="income">0</span> ₹</span> | 
+         <span class="expense">Expense: <span id="expense">0</span> ₹</span></p>
+    </div>
+
+    <!-- Add Transaction Form -->
+    <div class="card form">
+      <h3>Add Transaction</h3>
+      <input type="text" id="text" placeholder="Enter description...">
+      <input type="number" id="amount" placeholder="Enter amount...">
+      <select id="type">
+        <option value="income">Income</option>
+        <option value="expense">Expense</option>
+      </select>
+      <select id="category">
+        <option value="Food">Food</option>
+        <option value="Travel">Travel</option>
+        <option value="Rent">Rent</option>
+        <option value="Shopping">Shopping</option>
+        <option value="Other">Other</option>
+      </select>
+      <button id="addBtn">➕ Add Transaction</button>
+    </div>
+
+    <!-- Transaction List -->
+    <div class="card history">
+      <h3>Transaction History</h3>
+      <ul id="list"></ul>
+    </div>
+
+    <!-- Link to Chart Page -->
+    <div class="chart-link">
+      <a href="chart.html" class="btn">📊 View Charts</a>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
